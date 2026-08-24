@@ -1,1 +1,4 @@
 03_data/raw/00_spatial_anchors/OGIM/ogim_extended_infrastructure_nodes_global_20240515.csv
+03_data/raw/03_shipping/GFW/.gfw_token
+03_data/raw/03_shipping/GFW/gfw_aoi_port_visits.csv
+03_data/raw/03_shipping/emodnet_vessel_density_monthly_2017-2025/EMODnet_HA_Vessel_Density_10.zip
